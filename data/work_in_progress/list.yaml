@@ -1,5 +1,19 @@
 works:
+
+- title: "Capitalism for the People: Choice and Inequality in Sweden’s Premium Pension"
+  coauthors: "Erik Lindqvist, Fredrik Paues, Oytun Tükenmez, and Roine Vestman"
+  abstract: >
+      Using administrative data on 8 million people, we study the distributional consequences of individual investment choice over the first 25 years of Sweden’s mandatory Premium Pension System. All workers can choose from the same menu of hundreds of mutual funds or stay in a government-run default fund. If labor and capital markets reward the same skills, individual choice may amplify inequality. For 1.3 million men, we observe skills measured at military conscription. We find that cognitive skill predicts higher investment returns and noncognitive skill predicts lower returns, even though the labor market rewards the two almost equally. Workers who stayed in the default fund earned on average three percentage points more per year than those who chose their own funds. Using three quasi-experiments—a launch that encouraged choice, a retirement form that required choice, and fund closures that overrode choice—we show that policy had large and persistent effects on workers’ investment decisions and returns. The portfolios of less-educated workers were particularly sensitive to policy design. Among active investors, returns rose with income. But the lowest-income workers earned the highest returns overall because they were the most likely to stay in the default fund. Our simulations show that keeping everyone in the default fund would have raised average pension wealth at age 65 by 35 percent without increasing inequality.
+
+- title: "Knowing What the Firm Knows: Retrieval-Augmented AI at Work"
+  coauthors: "Antti Kauhanen and Petri Rouvinen"
+  abstract: >
+      We study retrieval-augmented generative AI in customer service at a large Finnish retail bank. The assistant enables agents to search approved internal guidance during customer interactions. We use 9.5 million records on an average daily workforce of 1,600 agents. Dynamic difference-in-differences estimates exploiting staggered adoption indicate a persistent 12% increase in daily customer interactions per agent. However, the average time per interaction is unchanged. Workers do more customer service, rather than doing the same work faster. The estimates indicate larger, more lasting throughput gains for agents with lower initial interaction counts. We find no evidence of improved or deteriorated customer outcomes. The findings highlight organizational knowledge access as a distinct form of AI assistance.
+
 - title: "Scarcity vs. Surplus: New Evidence on Technology and Labor Supply"
   coauthors: "Jonas Mueller-Gastell"
   abstract: >
       Does shortage of labor or abundance of labor encourage technology adoption? Are machines and men substitutes so that labor scarcity induces investment in technology, or are they complements so that availability of workers facilitates technology adoption? The project uses local labor supply shocks in Finland at the verge of industrialization to study how technology and labor supply interact. These shocks come from two sources: combat deaths and evacuations from invaded areas into designated towns during the Second World War, 1939–45. The project uses newly digitized local and plant-level data on technology use by type, employment, and organization. We find a positive effect of labor abundance on manufacturing development. Evidence on horsepower per person shows that additional labor does not crowd out capital but complements capital investment. Manufacturing employment share and gross value-added per person increase substantially across all identification strategies, including strategies based on military and evacuation plans.
+
+- title: "Technology and Worker Health: Evidence from Technology Grants"
+  coauthors: "Antti Kauhanen, Juha Luukkonen, and Pekka Martikainen"
