@@ -4,4 +4,4 @@ My [research](/#workingpapers) focuses on technology, work, and psychology, us
 
 __[CV](/pdf/Tuhkuri_CV.pdf)__ (Updated December 2026)
 
-__[Fields]()__: Labor Economics, Technology and Innovation, Psychology and Economics.
+{{< label "Fields" >}}: Labor Economics, Technology and Innovation, Psychology and Economics.
